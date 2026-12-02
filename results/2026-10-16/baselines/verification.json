@@ -1,0 +1,7 @@
+{
+  "test_evaluated": false,
+  "checkpoint_reload_predictions_equal": true,
+  "all_saved_metrics_recomputed": true,
+  "source_hashes_match": true,
+  "training_weights_match": true
+}

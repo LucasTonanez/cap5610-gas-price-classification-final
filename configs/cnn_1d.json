@@ -1,0 +1,15 @@
+{
+  "channels": [16, 32],
+  "kernel_size": 3,
+  "hidden_sizes": [64],
+  "dropout": 0.1,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 512,
+  "max_epochs": 20,
+  "patience": 4,
+  "min_improvement": 0.0001,
+  "max_seconds_per_seed": 180,
+  "cpu_threads": 4,
+  "class_weighted_loss": true
+}

@@ -1,0 +1,10 @@
+{
+  "test_evaluated": false,
+  "trial_artifacts_and_metrics_verified": 80,
+  "selected_checkpoint_reloads_verified": 12,
+  "seed_42_search_reruns_equal": true,
+  "source_plan_dataset_hashes_verified": true,
+  "trial_stop_reasons": {
+    "early_stopping": 80
+  }
+}

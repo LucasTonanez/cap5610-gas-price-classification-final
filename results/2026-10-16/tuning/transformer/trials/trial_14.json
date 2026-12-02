@@ -1,0 +1,150 @@
+{
+  "trial": 14,
+  "seed": 42,
+  "config": {
+    "hidden_sizes": [
+      64
+    ],
+    "dropout": 0.2,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "batch_size": 512,
+    "max_epochs": 20,
+    "patience": 4,
+    "min_improvement": 0.0001,
+    "max_seconds_per_seed": 180,
+    "cpu_threads": 4,
+    "class_weighted_loss": true,
+    "d_model": 32,
+    "heads": 2,
+    "layers": 2,
+    "feedforward": 64,
+    "loss": "cross_entropy",
+    "focal_gamma": 2.0
+  },
+  "result": {
+    "seed": 42,
+    "best_epoch": 6,
+    "epochs_run": 10,
+    "seconds": 67.03110837300119,
+    "stop_reason": "early_stopping",
+    "parameters": 21699,
+    "validation": {
+      "accuracy": 0.834948724362181,
+      "macro_f1": 0.6656909920540034,
+      "balanced_accuracy": 0.7554862437309188,
+      "confusion_matrix_actual_rows_predicted_columns": [
+        [
+          1665,
+          446,
+          331
+        ],
+        [
+          2052,
+          23185,
+          1748
+        ],
+        [
+          283,
+          419,
+          1855
+        ]
+      ],
+      "per_class": {
+        "down": {
+          "precision": 0.41625,
+          "recall": 0.6818181818181818,
+          "f1": 0.5169202111145607,
+          "support": 2442
+        },
+        "stable": {
+          "precision": 0.9640332640332641,
+          "recall": 0.8591810264962015,
+          "f1": 0.9085921426472029,
+          "support": 26985
+        },
+        "up": {
+          "precision": 0.47153024911032027,
+          "recall": 0.7254595228783731,
+          "f1": 0.5715606224002465,
+          "support": 2557
+        }
+      },
+      "zero_division_policy": "Precision/recall/F1 use zero when denominator is zero."
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_weighted_loss": 0.766854687911074,
+        "validation_macro_f1": 0.6556360888098669,
+        "validation_accuracy": 0.8319784892446224,
+        "elapsed_seconds": 6.497126140002365
+      },
+      {
+        "epoch": 2,
+        "train_weighted_loss": 0.7047835003927526,
+        "validation_macro_f1": 0.6600832997176646,
+        "validation_accuracy": 0.8326038019009505,
+        "elapsed_seconds": 13.10309424800289
+      },
+      {
+        "epoch": 3,
+        "train_weighted_loss": 0.6904383503822624,
+        "validation_macro_f1": 0.6654868871936759,
+        "validation_accuracy": 0.8363244122061031,
+        "elapsed_seconds": 19.716264436003257
+      },
+      {
+        "epoch": 4,
+        "train_weighted_loss": 0.6798425543947466,
+        "validation_macro_f1": 0.648681887294158,
+        "validation_accuracy": 0.8206603301650826,
+        "elapsed_seconds": 26.80696408100266
+      },
+      {
+        "epoch": 5,
+        "train_weighted_loss": 0.673073038782894,
+        "validation_macro_f1": 0.6503055589990322,
+        "validation_accuracy": 0.8146885942971486,
+        "elapsed_seconds": 33.504497940000874
+      },
+      {
+        "epoch": 6,
+        "train_weighted_loss": 0.6680753150776088,
+        "validation_macro_f1": 0.6656909920540034,
+        "validation_accuracy": 0.834948724362181,
+        "elapsed_seconds": 40.183464884001296
+      },
+      {
+        "epoch": 7,
+        "train_weighted_loss": 0.6615979193340661,
+        "validation_macro_f1": 0.6454493745291778,
+        "validation_accuracy": 0.8155327663831916,
+        "elapsed_seconds": 46.75752749300227
+      },
+      {
+        "epoch": 8,
+        "train_weighted_loss": 0.6586538267205067,
+        "validation_macro_f1": 0.6559675521735259,
+        "validation_accuracy": 0.8262256128064032,
+        "elapsed_seconds": 53.347495524001715
+      },
+      {
+        "epoch": 9,
+        "train_weighted_loss": 0.6535655352595166,
+        "validation_macro_f1": 0.6401037581414871,
+        "validation_accuracy": 0.8111555777888945,
+        "elapsed_seconds": 60.115617824001674
+      },
+      {
+        "epoch": 10,
+        "train_weighted_loss": 0.6516605515703005,
+        "validation_macro_f1": 0.6593797931858851,
+        "validation_accuracy": 0.8320410205102551,
+        "elapsed_seconds": 66.71641933100182
+      }
+    ]
+  },
+  "checkpoint_sha256": "026aa769113d1acf4eb87127f23023dd72c92f3464f94045b037bbfb503c8be3",
+  "predictions_sha256": "5463600e147fc853eccf304d778c694a146ea52bd8f34b30c21c62d77ed4f08f"
+}

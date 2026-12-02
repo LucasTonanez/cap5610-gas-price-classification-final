@@ -1,0 +1,65 @@
+{
+  "archive_member": "PrixCarburants_annuel_2025.xml",
+  "archive_year": 2025,
+  "block_length": 15,
+  "counts_by_class": {
+    "test": {
+      "down": 3261,
+      "stable": 24377,
+      "up": 3724
+    },
+    "train": {
+      "down": 15424,
+      "stable": 114028,
+      "up": 13366
+    },
+    "validation": {
+      "down": 2442,
+      "stable": 26984,
+      "up": 2558
+    }
+  },
+  "counts_by_split": {
+    "test": 31362,
+    "train": 142818,
+    "validation": 31984
+  },
+  "counts_by_split_and_grade": {
+    "test": {
+      "E10": 12320,
+      "E85": 5663,
+      "SP95": 1836,
+      "SP98": 11543
+    },
+    "train": {
+      "E10": 55458,
+      "E85": 23755,
+      "SP95": 10929,
+      "SP98": 52676
+    },
+    "validation": {
+      "E10": 12590,
+      "E85": 5697,
+      "SP95": 1965,
+      "SP98": 11732
+    }
+  },
+  "duplicate_selected_events_removed": 0,
+  "fuels": [
+    "E10",
+    "E85",
+    "SP95",
+    "SP98"
+  ],
+  "histories_cross_split_boundaries": false,
+  "history_length": 14,
+  "raw_price_records": 5302458,
+  "selected_gasoline_records": 3505389,
+  "source": "data/2025.zip",
+  "station_count": 14420,
+  "station_fuel_pair_count": 23531,
+  "threshold_eur": "0.01",
+  "train_end": "2025-08-31",
+  "validation_end": "2025-10-31",
+  "windows_overlap": false
+}

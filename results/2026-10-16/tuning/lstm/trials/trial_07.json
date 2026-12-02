@@ -1,0 +1,140 @@
+{
+  "trial": 7,
+  "seed": 42,
+  "config": {
+    "lstm_hidden_size": 64,
+    "hidden_sizes": [
+      64
+    ],
+    "dropout": 0.3,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 512,
+    "max_epochs": 20,
+    "patience": 4,
+    "min_improvement": 0.0001,
+    "max_seconds_per_seed": 180,
+    "cpu_threads": 4,
+    "class_weighted_loss": true,
+    "loss": "focal",
+    "focal_gamma": 2.0
+  },
+  "result": {
+    "seed": 42,
+    "best_epoch": 5,
+    "epochs_run": 9,
+    "seconds": 29.987398041001143,
+    "stop_reason": "early_stopping",
+    "parameters": 25539,
+    "validation": {
+      "accuracy": 0.827132316158079,
+      "macro_f1": 0.6527471663815604,
+      "balanced_accuracy": 0.7467453040447901,
+      "confusion_matrix_actual_rows_predicted_columns": [
+        [
+          1590,
+          432,
+          420
+        ],
+        [
+          1882,
+          22979,
+          2124
+        ],
+        [
+          279,
+          392,
+          1886
+        ]
+      ],
+      "per_class": {
+        "down": {
+          "precision": 0.4238869634764063,
+          "recall": 0.6511056511056511,
+          "f1": 0.513482964637494,
+          "support": 2442
+        },
+        "stable": {
+          "precision": 0.9653825148090577,
+          "recall": 0.8515471558273114,
+          "f1": 0.9048987949909427,
+          "support": 26985
+        },
+        "up": {
+          "precision": 0.4257336343115124,
+          "recall": 0.7375831052014079,
+          "f1": 0.5398597395162444,
+          "support": 2557
+        }
+      },
+      "zero_division_policy": "Precision/recall/F1 use zero when denominator is zero."
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_weighted_loss": 0.3375010230581495,
+        "validation_macro_f1": 0.6523480314341872,
+        "validation_accuracy": 0.8219422211105553,
+        "elapsed_seconds": 3.1935989420016995
+      },
+      {
+        "epoch": 2,
+        "train_weighted_loss": 0.30181922204769024,
+        "validation_macro_f1": 0.6441739420480732,
+        "validation_accuracy": 0.8170335167583792,
+        "elapsed_seconds": 6.499965831000736
+      },
+      {
+        "epoch": 3,
+        "train_weighted_loss": 0.2925781493708868,
+        "validation_macro_f1": 0.6492526515138631,
+        "validation_accuracy": 0.8253814407203601,
+        "elapsed_seconds": 9.627503547002561
+      },
+      {
+        "epoch": 4,
+        "train_weighted_loss": 0.28543437950154604,
+        "validation_macro_f1": 0.6442409593337631,
+        "validation_accuracy": 0.8164707353676839,
+        "elapsed_seconds": 12.939099148003152
+      },
+      {
+        "epoch": 5,
+        "train_weighted_loss": 0.279476194830512,
+        "validation_macro_f1": 0.6527471663815604,
+        "validation_accuracy": 0.827132316158079,
+        "elapsed_seconds": 16.170829045000573
+      },
+      {
+        "epoch": 6,
+        "train_weighted_loss": 0.2753621129563663,
+        "validation_macro_f1": 0.6438511540510214,
+        "validation_accuracy": 0.8184092046023012,
+        "elapsed_seconds": 19.46652526500111
+      },
+      {
+        "epoch": 7,
+        "train_weighted_loss": 0.27078969494357846,
+        "validation_macro_f1": 0.6489109994719581,
+        "validation_accuracy": 0.8260692846423212,
+        "elapsed_seconds": 22.856644679002784
+      },
+      {
+        "epoch": 8,
+        "train_weighted_loss": 0.266858695393795,
+        "validation_macro_f1": 0.6502967525381108,
+        "validation_accuracy": 0.8269447223611806,
+        "elapsed_seconds": 26.27708818800238
+      },
+      {
+        "epoch": 9,
+        "train_weighted_loss": 0.2632242939948608,
+        "validation_macro_f1": 0.6515961642920113,
+        "validation_accuracy": 0.8277888944472236,
+        "elapsed_seconds": 29.822539099001006
+      }
+    ]
+  },
+  "checkpoint_sha256": "d41d4bdef247b4beefcf750b88e5fc5aa1d09f94ff7cd611eb104abe517d1e51",
+  "predictions_sha256": "b556840a5655420931fe2b9def29a022a5213ef83742eb76a3433a772b4fed31"
+}

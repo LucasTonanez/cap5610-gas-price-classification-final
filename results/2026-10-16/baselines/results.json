@@ -1,0 +1,218 @@
+{
+  "split": "validation",
+  "test_evaluated": false,
+  "manifest_sha256": "eeb1685a28fba76c472a558ba06abfece46a5b44573725885b1a0e1cf9584251",
+  "archive_sha256": "383379223bd43f9d28626e203b53fc01bb248e8f85dfe88e2bdd9830231345ad",
+  "classes": [
+    "down",
+    "stable",
+    "up"
+  ],
+  "class_weights": [
+    3.0864884853363037,
+    0.41749393939971924,
+    3.5617237091064453
+  ],
+  "fit": {
+    "solver": "full-batch LBFGS with strong-Wolfe line search",
+    "l2": 0.0001,
+    "max_iter": 1000,
+    "iterations": 605,
+    "dtype": "float64",
+    "gradient_tolerance": 1e-06,
+    "gradient_tolerance_met": true,
+    "closure_calls": 652,
+    "initial_objective": 1.0986122886681096,
+    "final_objective": 0.7675174157877139,
+    "max_abs_gradient": 9.288957648809261e-07,
+    "reached_iteration_limit": false,
+    "seconds": 29.655998882997665
+  },
+  "logistic_definition": "softmax linear model; training-weighted mean cross-entropy + L2/2; intercept unpenalized; no validation fitting",
+  "environment": {
+    "python": "3.10.12",
+    "torch": "2.6.0+cpu"
+  },
+  "source_sha256": {
+    "scripts/strong_baselines.py": "35bd0e6f55af1450c2ef3f302b073478353247492fa6f0b60aa2374e0b0895dc",
+    "scripts/build_features.py": "8bd42713aa94b1b2ab47d8ea63de5aaa423a91a2aab7134d5af8b6f14e0f25aa",
+    "scripts/count_french_sequences.py": "97e475891956a4afcdc7908562c234ac2d49cc035073b79dc4f64859883f364f",
+    "scripts/train_mlp.py": "dc78c078940e0336dbe85d1051d2cc612c936b1df73a0fd7a51fcd3822d7c158",
+    "scripts/evaluate_baselines.py": "aee8ff1432f5478bc1da281b1fccd3802b0c750327cadefb1b3adb055b335b2b"
+  },
+  "metrics": {
+    "stable": {
+      "accuracy": 0.8437031015507754,
+      "macro_f1": 0.30507554816937715,
+      "balanced_accuracy": 0.3333333333333333,
+      "confusion_matrix_actual_rows_predicted_columns": [
+        [
+          0,
+          2442,
+          0
+        ],
+        [
+          0,
+          26985,
+          0
+        ],
+        [
+          0,
+          2557,
+          0
+        ]
+      ],
+      "per_class": {
+        "down": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2442
+        },
+        "stable": {
+          "precision": 0.8437031015507754,
+          "recall": 1.0,
+          "f1": 0.9152266445081314,
+          "support": 26985
+        },
+        "up": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2557
+        }
+      },
+      "zero_division_policy": "Precision/recall/F1 use zero when denominator is zero."
+    },
+    "majority": {
+      "accuracy": 0.8437031015507754,
+      "macro_f1": 0.30507554816937715,
+      "balanced_accuracy": 0.3333333333333333,
+      "confusion_matrix_actual_rows_predicted_columns": [
+        [
+          0,
+          2442,
+          0
+        ],
+        [
+          0,
+          26985,
+          0
+        ],
+        [
+          0,
+          2557,
+          0
+        ]
+      ],
+      "per_class": {
+        "down": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2442
+        },
+        "stable": {
+          "precision": 0.8437031015507754,
+          "recall": 1.0,
+          "f1": 0.9152266445081314,
+          "support": 26985
+        },
+        "up": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2557
+        }
+      },
+      "zero_division_policy": "Precision/recall/F1 use zero when denominator is zero."
+    },
+    "previous_movement": {
+      "accuracy": 0.7858616808404202,
+      "macro_f1": 0.3701230674747935,
+      "balanced_accuracy": 0.37029370145101886,
+      "confusion_matrix_actual_rows_predicted_columns": [
+        [
+          247,
+          842,
+          1353
+        ],
+        [
+          1212,
+          24641,
+          1132
+        ],
+        [
+          1070,
+          1240,
+          247
+        ]
+      ],
+      "per_class": {
+        "down": {
+          "precision": 0.09766706207987347,
+          "recall": 0.10114660114660115,
+          "f1": 0.09937638302152485,
+          "support": 2442
+        },
+        "stable": {
+          "precision": 0.9220895857501029,
+          "recall": 0.9131369279229201,
+          "f1": 0.9175914202725851,
+          "support": 26985
+        },
+        "up": {
+          "precision": 0.0904099560761347,
+          "recall": 0.0965975752835354,
+          "f1": 0.09340139913027037,
+          "support": 2557
+        }
+      },
+      "zero_division_policy": "Precision/recall/F1 use zero when denominator is zero."
+    },
+    "multinomial_logistic": {
+      "accuracy": 0.8142821410705353,
+      "macro_f1": 0.6351944561135848,
+      "balanced_accuracy": 0.730651311816314,
+      "confusion_matrix_actual_rows_predicted_columns": [
+        [
+          1660,
+          440,
+          342
+        ],
+        [
+          2564,
+          22665,
+          1756
+        ],
+        [
+          416,
+          422,
+          1719
+        ]
+      ],
+      "per_class": {
+        "down": {
+          "precision": 0.3577586206896552,
+          "recall": 0.6797706797706797,
+          "f1": 0.4687941259531206,
+          "support": 2442
+        },
+        "stable": {
+          "precision": 0.9633612445275641,
+          "recall": 0.839911061700945,
+          "f1": 0.8974105163129553,
+          "support": 26985
+        },
+        "up": {
+          "precision": 0.45035368090123135,
+          "recall": 0.6722721939773172,
+          "f1": 0.5393787260746784,
+          "support": 2557
+        }
+      },
+      "zero_division_policy": "Precision/recall/F1 use zero when denominator is zero."
+    }
+  },
+  "checkpoint_sha256": "358ace4129791b79ded993f86194d95036338148189c15751065bbcf0bc0b697"
+}

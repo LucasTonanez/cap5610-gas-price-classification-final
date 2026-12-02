@@ -1,0 +1,126 @@
+{
+  "manifest_sha256": "eeb1685a28fba76c472a558ba06abfece46a5b44573725885b1a0e1cf9584251",
+  "plan_sha256": "a404cfbd73fde80527d60fcf25b74c1d5109534b14ae87089fa8fd94bf761ecd",
+  "source_sha256": {
+    "scripts/tune_models.py": "2751359bc8cb7e55c21f2b378634d32f6e7e75fbd4982884dadc22d259b93620",
+    "scripts/train_mlp.py": "dc78c078940e0336dbe85d1051d2cc612c936b1df73a0fd7a51fcd3822d7c158",
+    "scripts/train_cnn.py": "f45a4a1f134ab4e73b659bac7bb284397641353420460d2ccd1df479ce5c9213",
+    "scripts/train_lstm.py": "a81beba95045d263d0a5e6037cde31930291ce957369e33b4b1186ddcbcead48",
+    "scripts/train_transformer.py": "0d830fa72688899a39eb9359059fb83c80b3111b14b273b51bc9f374cad293ea",
+    "scripts/build_features.py": "8bd42713aa94b1b2ab47d8ea63de5aaa423a91a2aab7134d5af8b6f14e0f25aa",
+    "scripts/evaluate_baselines.py": "aee8ff1432f5478bc1da281b1fccd3802b0c750327cadefb1b3adb055b335b2b",
+    "scripts/count_french_sequences.py": "97e475891956a4afcdc7908562c234ac2d49cc035073b79dc4f64859883f364f",
+    "models/mlp.py": "2da4576ab7e071c7eccca334667d9fd05362c682c3827f4adc8eb40cc609fbe4",
+    "models/cnn_1d.py": "1d2dcce5d88c26314b9770019dce106e5e2caac85ba2513581c5084be695ca6c",
+    "models/lstm.py": "4d377539248cbf008f1e99cfed565a95036782f229b993a8f5c2690b894a208e",
+    "models/transformer.py": "3bf34b634adf4e9a5e3685bf2a72860d13a9d468b536a4afdf89c6774e9e0a85"
+  },
+  "test_evaluated": false,
+  "status": "validation search; selection uses seed 42; final repeats include that seed",
+  "models": {
+    "mlp": {
+      "selected_trial": 12,
+      "search_seed": 42,
+      "validation_macro_f1": 0.6651331637381065,
+      "test_evaluated": false,
+      "trials_completed": 20,
+      "search_training_seconds": 89.65558249700189,
+      "best_by_loss": {
+        "cross_entropy": 0.6651331637381065,
+        "focal": 0.664931326817955
+      },
+      "selected_three_seed_summary": {
+        "macro_f1": {
+          "mean": 0.6624162911815216,
+          "sample_std": 0.006915740872701147
+        },
+        "accuracy": {
+          "mean": 0.8341983491745872,
+          "sample_std": 0.004972218716601845
+        },
+        "balanced_accuracy": {
+          "mean": 0.749296181229122,
+          "sample_std": 0.0037716726786622716
+        }
+      }
+    },
+    "cnn_1d": {
+      "selected_trial": 12,
+      "search_seed": 42,
+      "validation_macro_f1": 0.6671994779550389,
+      "test_evaluated": false,
+      "trials_completed": 20,
+      "search_training_seconds": 228.9100214120008,
+      "best_by_loss": {
+        "cross_entropy": 0.6671994779550389,
+        "focal": 0.6589817994558932
+      },
+      "selected_three_seed_summary": {
+        "macro_f1": {
+          "mean": 0.6605129387767725,
+          "sample_std": 0.007199114496177951
+        },
+        "accuracy": {
+          "mean": 0.8284246289811573,
+          "sample_std": 0.006113557261065074
+        },
+        "balanced_accuracy": {
+          "mean": 0.7556356026911412,
+          "sample_std": 0.0026484552269946697
+        }
+      }
+    },
+    "lstm": {
+      "selected_trial": 15,
+      "search_seed": 42,
+      "validation_macro_f1": 0.6603835781004525,
+      "test_evaluated": false,
+      "trials_completed": 20,
+      "search_training_seconds": 992.761911501002,
+      "best_by_loss": {
+        "cross_entropy": 0.6590126999404823,
+        "focal": 0.6603835781004525
+      },
+      "selected_three_seed_summary": {
+        "macro_f1": {
+          "mean": 0.6592421214960336,
+          "sample_std": 0.0020093359105822143
+        },
+        "accuracy": {
+          "mean": 0.8316033016508254,
+          "sample_std": 5.415366456881999e-05
+        },
+        "balanced_accuracy": {
+          "mean": 0.741409126028596,
+          "sample_std": 0.0028882402171263033
+        }
+      }
+    },
+    "transformer": {
+      "selected_trial": 19,
+      "search_seed": 42,
+      "validation_macro_f1": 0.6720670643798563,
+      "test_evaluated": false,
+      "trials_completed": 20,
+      "search_training_seconds": 1282.4065143379958,
+      "best_by_loss": {
+        "cross_entropy": 0.6664998906023855,
+        "focal": 0.6720670643798563
+      },
+      "selected_three_seed_summary": {
+        "macro_f1": {
+          "mean": 0.6657906119003607,
+          "sample_std": 0.00642640002918799
+        },
+        "accuracy": {
+          "mean": 0.8355844588961148,
+          "sample_std": 0.0030164990075050593
+        },
+        "balanced_accuracy": {
+          "mean": 0.7492276050720178,
+          "sample_std": 0.006473044933770304
+        }
+      }
+    }
+  }
+}

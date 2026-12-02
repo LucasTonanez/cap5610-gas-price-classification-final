@@ -1,0 +1,140 @@
+{
+  "trial": 1,
+  "seed": 42,
+  "config": {
+    "lstm_hidden_size": 64,
+    "hidden_sizes": [
+      64
+    ],
+    "dropout": 0.1,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 512,
+    "max_epochs": 20,
+    "patience": 4,
+    "min_improvement": 0.0001,
+    "max_seconds_per_seed": 180,
+    "cpu_threads": 4,
+    "class_weighted_loss": true,
+    "loss": "focal",
+    "focal_gamma": 2.0
+  },
+  "result": {
+    "seed": 42,
+    "best_epoch": 5,
+    "epochs_run": 9,
+    "seconds": 46.82769419200122,
+    "stop_reason": "early_stopping",
+    "parameters": 25539,
+    "validation": {
+      "accuracy": 0.8261318159079539,
+      "macro_f1": 0.6519334124273208,
+      "balanced_accuracy": 0.7469032312917033,
+      "confusion_matrix_actual_rows_predicted_columns": [
+        [
+          1584,
+          444,
+          414
+        ],
+        [
+          1865,
+          22942,
+          2178
+        ],
+        [
+          282,
+          378,
+          1897
+        ]
+      ],
+      "per_class": {
+        "down": {
+          "precision": 0.4245510586974002,
+          "recall": 0.6486486486486487,
+          "f1": 0.513202656730925,
+          "support": 2442
+        },
+        "stable": {
+          "precision": 0.9654098636593166,
+          "recall": 0.8501760237168797,
+          "f1": 0.9041360420894993,
+          "support": 26985
+        },
+        "up": {
+          "precision": 0.42258854978837157,
+          "recall": 0.7418850215095816,
+          "f1": 0.5384615384615384,
+          "support": 2557
+        }
+      },
+      "zero_division_policy": "Precision/recall/F1 use zero when denominator is zero."
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_weighted_loss": 0.3281227230256108,
+        "validation_macro_f1": 0.6483804338357374,
+        "validation_accuracy": 0.8203476738369184,
+        "elapsed_seconds": 5.150058910003281
+      },
+      {
+        "epoch": 2,
+        "train_weighted_loss": 0.292261769171381,
+        "validation_macro_f1": 0.6298958040160266,
+        "validation_accuracy": 0.8059654827413707,
+        "elapsed_seconds": 10.287967059000948
+      },
+      {
+        "epoch": 3,
+        "train_weighted_loss": 0.28289434550618453,
+        "validation_macro_f1": 0.6464105279345391,
+        "validation_accuracy": 0.8216608304152077,
+        "elapsed_seconds": 15.572691957000643
+      },
+      {
+        "epoch": 4,
+        "train_weighted_loss": 0.2745473326015443,
+        "validation_macro_f1": 0.6374330479938927,
+        "validation_accuracy": 0.8079352176088044,
+        "elapsed_seconds": 20.681497535002563
+      },
+      {
+        "epoch": 5,
+        "train_weighted_loss": 0.2676940961799353,
+        "validation_macro_f1": 0.6519334124273208,
+        "validation_accuracy": 0.8261318159079539,
+        "elapsed_seconds": 25.76322045699999
+      },
+      {
+        "epoch": 6,
+        "train_weighted_loss": 0.2623119791577481,
+        "validation_macro_f1": 0.6378982248416808,
+        "validation_accuracy": 0.8125625312656328,
+        "elapsed_seconds": 30.924304730000586
+      },
+      {
+        "epoch": 7,
+        "train_weighted_loss": 0.25766185719159007,
+        "validation_macro_f1": 0.6427856404084896,
+        "validation_accuracy": 0.8203789394697348,
+        "elapsed_seconds": 36.129872501001955
+      },
+      {
+        "epoch": 8,
+        "train_weighted_loss": 0.25296815060706473,
+        "validation_macro_f1": 0.6459766296373979,
+        "validation_accuracy": 0.8216608304152077,
+        "elapsed_seconds": 41.45216483600234
+      },
+      {
+        "epoch": 9,
+        "train_weighted_loss": 0.24943228472734683,
+        "validation_macro_f1": 0.644515336229381,
+        "validation_accuracy": 0.8220985492746373,
+        "elapsed_seconds": 46.69267662400307
+      }
+    ]
+  },
+  "checkpoint_sha256": "0fea0f914b4573674acfb4a5c8c3c45c47a2977aed116463cc3c83006fee2ece",
+  "predictions_sha256": "22c797e7f47e36b1f5f5ea2273235db06da4b3f9bfad8c869ccfb67f85192736"
+}

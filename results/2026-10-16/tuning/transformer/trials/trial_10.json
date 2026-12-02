@@ -1,0 +1,143 @@
+{
+  "trial": 10,
+  "seed": 42,
+  "config": {
+    "hidden_sizes": [
+      64
+    ],
+    "dropout": 0.3,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.001,
+    "batch_size": 512,
+    "max_epochs": 20,
+    "patience": 4,
+    "min_improvement": 0.0001,
+    "max_seconds_per_seed": 180,
+    "cpu_threads": 4,
+    "class_weighted_loss": true,
+    "d_model": 32,
+    "heads": 4,
+    "layers": 2,
+    "feedforward": 128,
+    "loss": "cross_entropy",
+    "focal_gamma": 2.0
+  },
+  "result": {
+    "seed": 42,
+    "best_epoch": 5,
+    "epochs_run": 9,
+    "seconds": 86.19238712399965,
+    "stop_reason": "early_stopping",
+    "parameters": 30019,
+    "validation": {
+      "accuracy": 0.828195347673837,
+      "macro_f1": 0.6565736505361327,
+      "balanced_accuracy": 0.7415179061209111,
+      "confusion_matrix_actual_rows_predicted_columns": [
+        [
+          1785,
+          447,
+          210
+        ],
+        [
+          2738,
+          23071,
+          1176
+        ],
+        [
+          506,
+          418,
+          1633
+        ]
+      ],
+      "per_class": {
+        "down": {
+          "precision": 0.3549413402266852,
+          "recall": 0.730958230958231,
+          "f1": 0.4778476776870566,
+          "support": 2442
+        },
+        "stable": {
+          "precision": 0.9638619652406417,
+          "recall": 0.8549564572910876,
+          "f1": 0.9061487402054162,
+          "support": 26985
+        },
+        "up": {
+          "precision": 0.5409075852931434,
+          "recall": 0.6386390301134142,
+          "f1": 0.5857245337159254,
+          "support": 2557
+        }
+      },
+      "zero_division_policy": "Precision/recall/F1 use zero when denominator is zero."
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_weighted_loss": 0.8463199778651124,
+        "validation_macro_f1": 0.6519885321017168,
+        "validation_accuracy": 0.823755627813907,
+        "elapsed_seconds": 9.049744718999136
+      },
+      {
+        "epoch": 2,
+        "train_weighted_loss": 0.7388786228871098,
+        "validation_macro_f1": 0.6500496157867272,
+        "validation_accuracy": 0.8194722361180591,
+        "elapsed_seconds": 18.65000773200154
+      },
+      {
+        "epoch": 3,
+        "train_weighted_loss": 0.720525901969392,
+        "validation_macro_f1": 0.6497788895984081,
+        "validation_accuracy": 0.82338044022011,
+        "elapsed_seconds": 28.606565627000236
+      },
+      {
+        "epoch": 4,
+        "train_weighted_loss": 0.7104640880684626,
+        "validation_macro_f1": 0.6500394915565931,
+        "validation_accuracy": 0.8253814407203601,
+        "elapsed_seconds": 38.106131561999064
+      },
+      {
+        "epoch": 5,
+        "train_weighted_loss": 0.7041332189601297,
+        "validation_macro_f1": 0.6565736505361327,
+        "validation_accuracy": 0.828195347673837,
+        "elapsed_seconds": 47.722956493998936
+      },
+      {
+        "epoch": 6,
+        "train_weighted_loss": 0.6989733831005615,
+        "validation_macro_f1": 0.6499203794905515,
+        "validation_accuracy": 0.8219734867433717,
+        "elapsed_seconds": 57.14380709699981
+      },
+      {
+        "epoch": 7,
+        "train_weighted_loss": 0.6961955534238088,
+        "validation_macro_f1": 0.6553041677773891,
+        "validation_accuracy": 0.8271948474237119,
+        "elapsed_seconds": 66.55296196299969
+      },
+      {
+        "epoch": 8,
+        "train_weighted_loss": 0.688331649144978,
+        "validation_macro_f1": 0.6482137364212425,
+        "validation_accuracy": 0.8213794397198599,
+        "elapsed_seconds": 76.08348151799873
+      },
+      {
+        "epoch": 9,
+        "train_weighted_loss": 0.6864060250706726,
+        "validation_macro_f1": 0.6528101031423174,
+        "validation_accuracy": 0.8248811905952976,
+        "elapsed_seconds": 85.63409016999867
+      }
+    ]
+  },
+  "checkpoint_sha256": "337a26b1ec1d1e6d2155a4af2803c0fad0f9849fb3db1fae5e21c8ded88d0578",
+  "predictions_sha256": "8a3c7bb10c20e4754b88a25689ca95a4918d63f7987fca2913440dfb650c7ee9"
+}

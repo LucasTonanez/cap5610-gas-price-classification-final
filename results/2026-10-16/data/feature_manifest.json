@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "archive_sha256": "383379223bd43f9d28626e203b53fc01bb248e8f85dfe88e2bdd9830231345ad",
+  "quality_audit": {
+    "exact_duplicates_removed": 0,
+    "conflicting_timestamp_events_removed": 2
+  },
+  "config_sha256": "0adb0c7c62f8c666a9f54882fec5b741b170428570040a9d6d7749becdc241dc",
+  "archive_member": "PrixCarburants_annuel_2025.xml",
+  "config": {
+    "dataset_year": 2025,
+    "fuel_grades": [
+      "E10",
+      "E85",
+      "SP95",
+      "SP98"
+    ],
+    "history_events": 14,
+    "target_events": 1,
+    "stride_events": 15,
+    "threshold_eur": "0.01",
+    "stable_includes_boundaries": true,
+    "train_end": "2025-08-31",
+    "validation_end": "2025-10-31",
+    "test_end": "2025-12-31",
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "models": [
+      "mlp",
+      "cnn_1d",
+      "lstm",
+      "transformer"
+    ],
+    "primary_metric": "macro_f1",
+    "baselines": [
+      "majority_class",
+      "stable"
+    ],
+    "note": "Design configuration; the standalone counter uses matching CLI defaults, not this file. Training budgets are to be agreed before tuning."
+  },
+  "python_version": "3.10.12",
+  "numpy_version": "1.26.4",
+  "classes": [
+    "down",
+    "stable",
+    "up"
+  ],
+  "event_features": [
+    "price_eur",
+    "price_change_eur",
+    "price_change_pct",
+    "hours_since_previous_update",
+    "hour_sin",
+    "hour_cos",
+    "day_of_week_sin",
+    "day_of_week_cos",
+    "is_weekend"
+  ],
+  "context_features": [
+    "mean_price_3_events",
+    "mean_price_7_events",
+    "mean_price_14_events",
+    "std_price_3_events",
+    "std_price_7_events",
+    "std_price_14_events",
+    "min_price_7_events",
+    "max_price_7_events",
+    "price_range_7_events",
+    "min_price_14_events",
+    "max_price_14_events",
+    "price_range_14_events",
+    "price_trend_slope_3_events",
+    "price_trend_slope_7_events",
+    "price_trend_slope_14_events",
+    "current_minus_mean_3_events",
+    "current_minus_mean_7_events",
+    "current_minus_mean_14_events",
+    "mean_update_gap_hours",
+    "std_update_gap_hours",
+    "min_update_gap_hours",
+    "max_update_gap_hours",
+    "updates_in_previous_24_hours",
+    "updates_in_previous_7_days",
+    "up_moves_in_history",
+    "stable_moves_in_history",
+    "down_moves_in_history",
+    "fuel_is_e10",
+    "fuel_is_e85",
+    "fuel_is_sp95",
+    "fuel_is_sp98"
+  ],
+  "named_attributes": 40,
+  "mlp_input_width": 157,
+  "scaler": {
+    "dynamic_mean": [
+      1.6052055113140364,
+      -0.000588458235063743,
+      -0.02939061550753971,
+      41.85849604166835,
+      0.2546641849211058,
+      0.04420524119939335,
+      0.09888712797718405,
+      -0.07425772223520706,
+      0.19346450927554149
+    ],
+    "dynamic_scale": [
+      0.38644112795727453,
+      0.019414658703116938,
+      1.4436533608498392,
+      75.04555696936755,
+      0.540472707945911,
+      0.8006755194305452,
+      0.6830504413059666,
+      0.7198258171549505,
+      0.395013914852501
+    ],
+    "context_mean": [
+      1.6011006923601063,
+      1.6025175901831794,
+      1.6052055116232904,
+      0.005926405459099573,
+      0.010152114598827564,
+      0.0145247671651181,
+      1.5880111747139916,
+      1.6161659387735594,
+      0.028154763390805408,
+      1.58138441189542,
+      1.6273180137792882,
+      0.045933600811877924,
+      -0.0007713278425980164,
+      -0.0007248336045067281,
+      -0.0007336008834590109,
+      -0.0007846606664572247,
+      -0.002201558224197954,
+      -0.004889479723256192,
+      45.07838036008959,
+      28.11022699017285,
+      16.544047305089467,
+      114.06608380994072,
+      1.8734683303225084,
+      7.365129045358429,
+      1.251081796412217,
+      10.3107171364954,
+      1.4382010670923833,
+      0.3883123975969416,
+      0.16633057457743422,
+      0.07652396756711338,
+      0.3688330602585108
+    ],
+    "context_scale": [
+      0.3855601239229896,
+      0.3856424801089403,
+      0.3858973076241682,
+      0.01096197252950726,
+      0.01295360660013806,
+      0.014458366622452319,
+      0.3826785340403893,
+      0.3893170574049764,
+      0.03660247917082863,
+      0.3811099118606071,
+      0.39150174871001303,
+      0.04975468891462517,
+      0.011608594258948503,
+      0.00520580355632709,
+      0.0031607384409151106,
+      0.013100605182331948,
+      0.01886778939591419,
+      0.024359282424640114,
+      50.56943204629548,
+      50.71936763907474,
+      14.436306018249189,
+      185.31610657583235,
+      0.8353611963349277,
+      3.8319498537675685,
+      1.7906459064064124,
+      3.501899121614518,
+      1.9112106857533278,
+      0.487366268292691,
+      0.37237711333820667,
+      0.26583462896121823,
+      0.48248858423611013
+    ]
+  },
+  "class_weights": [
+    3.0864885892116183,
+    0.4174939488546673,
+    3.56172377674697
+  ],
+  "splits": {
+    "train": {
+      "samples": 142818,
+      "counts": {
+        "down": 15424,
+        "stable": 114028,
+        "up": 13366
+      },
+      "sample_ids_sha256": "c9efa71cff2aec5b67a2c5f57ffd60987e67c8c0047a28d2bf776728b54cacaa",
+      "file_sha256": "e4faeff996031e414b9858a10ccdbeaa80be3cd8824ea75e32b4904189a70884"
+    },
+    "validation": {
+      "samples": 31984,
+      "counts": {
+        "down": 2442,
+        "stable": 26985,
+        "up": 2557
+      },
+      "sample_ids_sha256": "d74de3c8291aa173e8bcced932b02e48127730df25b1d38c2e06b0e1b11045b6",
+      "file_sha256": "7c687c3e376663bb2df62f2bb60683b66519797dc00cbc29a9f3eb571bb7130e"
+    },
+    "test": {
+      "samples": 31362,
+      "counts": {
+        "down": 3261,
+        "stable": 24377,
+        "up": 3724
+      },
+      "sample_ids_sha256": "a38759fd9822f29ef4e6e8a765f085850c6ecdeb80aab85619af9fcf810f8688",
+      "file_sha256": "e48e21673ab67f0e259bd24e053aabe1e326b5a766757fdcbd78f5e629086d9e"
+    }
+  },
+  "excluded_metadata": [
+    "station_latitude",
+    "station_longitude",
+    "station_is_motorway"
+  ]
+}

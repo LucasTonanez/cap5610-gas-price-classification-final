@@ -1,0 +1,144 @@
+{
+  "trial": 4,
+  "seed": 42,
+  "config": {
+    "channels": [
+      16,
+      32
+    ],
+    "kernel_size": 5,
+    "hidden_sizes": [
+      64
+    ],
+    "dropout": 0.1,
+    "learning_rate": 0.003,
+    "weight_decay": 0.0001,
+    "batch_size": 512,
+    "max_epochs": 20,
+    "patience": 4,
+    "min_improvement": 0.0001,
+    "max_seconds_per_seed": 180,
+    "cpu_threads": 4,
+    "class_weighted_loss": true,
+    "loss": "cross_entropy",
+    "focal_gamma": 2.0
+  },
+  "result": {
+    "seed": 42,
+    "best_epoch": 5,
+    "epochs_run": 9,
+    "seconds": 11.264221584999177,
+    "stop_reason": "early_stopping",
+    "parameters": 34243,
+    "validation": {
+      "accuracy": 0.8209104552276139,
+      "macro_f1": 0.6473079087922063,
+      "balanced_accuracy": 0.7461343503913759,
+      "confusion_matrix_actual_rows_predicted_columns": [
+        [
+          1641,
+          417,
+          384
+        ],
+        [
+          2395,
+          22767,
+          1823
+        ],
+        [
+          329,
+          380,
+          1848
+        ]
+      ],
+      "per_class": {
+        "down": {
+          "precision": 0.3759450171821306,
+          "recall": 0.671990171990172,
+          "f1": 0.4821507271925959,
+          "support": 2442
+        },
+        "stable": {
+          "precision": 0.9661772194873536,
+          "recall": 0.8436909394107838,
+          "f1": 0.900789333122317,
+          "support": 26985
+        },
+        "up": {
+          "precision": 0.4557336621454994,
+          "recall": 0.7227219397731717,
+          "f1": 0.558983666061706,
+          "support": 2557
+        }
+      },
+      "zero_division_policy": "Precision/recall/F1 use zero when denominator is zero."
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_weighted_loss": 0.7327793290278233,
+        "validation_macro_f1": 0.6300152873428849,
+        "validation_accuracy": 0.8074974987493747,
+        "elapsed_seconds": 1.2855268089988385
+      },
+      {
+        "epoch": 2,
+        "train_weighted_loss": 0.6712751804168855,
+        "validation_macro_f1": 0.6324791939822113,
+        "validation_accuracy": 0.802463731865933,
+        "elapsed_seconds": 2.6148737000003166
+      },
+      {
+        "epoch": 3,
+        "train_weighted_loss": 0.6520720050774947,
+        "validation_macro_f1": 0.6408329444710021,
+        "validation_accuracy": 0.8144072036018009,
+        "elapsed_seconds": 3.9396209429978626
+      },
+      {
+        "epoch": 4,
+        "train_weighted_loss": 0.6396645701633192,
+        "validation_macro_f1": 0.6468340752168956,
+        "validation_accuracy": 0.8176900950475238,
+        "elapsed_seconds": 5.169640707998042
+      },
+      {
+        "epoch": 5,
+        "train_weighted_loss": 0.6273026235151118,
+        "validation_macro_f1": 0.6473079087922063,
+        "validation_accuracy": 0.8209104552276139,
+        "elapsed_seconds": 6.442814957998053
+      },
+      {
+        "epoch": 6,
+        "train_weighted_loss": 0.6170829950091261,
+        "validation_macro_f1": 0.6388236291826416,
+        "validation_accuracy": 0.8155015007503752,
+        "elapsed_seconds": 7.659078065000358
+      },
+      {
+        "epoch": 7,
+        "train_weighted_loss": 0.6107562948220465,
+        "validation_macro_f1": 0.6199907722398622,
+        "validation_accuracy": 0.7924587293646823,
+        "elapsed_seconds": 8.871272354997927
+      },
+      {
+        "epoch": 8,
+        "train_weighted_loss": 0.6023628961582702,
+        "validation_macro_f1": 0.6426320728481464,
+        "validation_accuracy": 0.8204414707353677,
+        "elapsed_seconds": 10.00680154499787
+      },
+      {
+        "epoch": 9,
+        "train_weighted_loss": 0.5938425782023687,
+        "validation_macro_f1": 0.642078944501487,
+        "validation_accuracy": 0.8175962981490745,
+        "elapsed_seconds": 11.19430183499935
+      }
+    ]
+  },
+  "checkpoint_sha256": "69420f592e0d709a15c004592f2e60f0e2fab303da61bb455662589e5e507133",
+  "predictions_sha256": "6c9f9c02d78193c67c48d31b8f0ca401d1a7c66ab4bd1e6be90622e6fd3bb617"
+}

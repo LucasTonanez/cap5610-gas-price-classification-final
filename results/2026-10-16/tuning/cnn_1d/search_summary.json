@@ -1,0 +1,12 @@
+{
+  "selected_trial": 12,
+  "search_seed": 42,
+  "validation_macro_f1": 0.6671994779550389,
+  "test_evaluated": false,
+  "trials_completed": 20,
+  "search_training_seconds": 228.9100214120008,
+  "best_by_loss": {
+    "cross_entropy": 0.6671994779550389,
+    "focal": 0.6589817994558932
+  }
+}

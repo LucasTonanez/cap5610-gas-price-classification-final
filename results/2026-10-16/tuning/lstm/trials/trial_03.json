@@ -1,0 +1,147 @@
+{
+  "trial": 3,
+  "seed": 42,
+  "config": {
+    "lstm_hidden_size": 96,
+    "hidden_sizes": [
+      64
+    ],
+    "dropout": 0.1,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "batch_size": 512,
+    "max_epochs": 20,
+    "patience": 4,
+    "min_improvement": 0.0001,
+    "max_seconds_per_seed": 180,
+    "cpu_threads": 4,
+    "class_weighted_loss": true,
+    "loss": "focal",
+    "focal_gamma": 2.0
+  },
+  "result": {
+    "seed": 42,
+    "best_epoch": 6,
+    "epochs_run": 10,
+    "seconds": 78.46227408699997,
+    "stop_reason": "early_stopping",
+    "parameters": 49475,
+    "validation": {
+      "accuracy": 0.8267571285642822,
+      "macro_f1": 0.6541923194818932,
+      "balanced_accuracy": 0.7469101643952402,
+      "confusion_matrix_actual_rows_predicted_columns": [
+        [
+          1641,
+          465,
+          336
+        ],
+        [
+          2324,
+          22967,
+          1694
+        ],
+        [
+          332,
+          390,
+          1835
+        ]
+      ],
+      "per_class": {
+        "down": {
+          "precision": 0.381894344891785,
+          "recall": 0.671990171990172,
+          "f1": 0.48701587772666566,
+          "support": 2442
+        },
+        "stable": {
+          "precision": 0.9641088069851398,
+          "recall": 0.8511024643320363,
+          "f1": 0.90408801936741,
+          "support": 26985
+        },
+        "up": {
+          "precision": 0.47477360931435963,
+          "recall": 0.7176378568635119,
+          "f1": 0.5714730613516039,
+          "support": 2557
+        }
+      },
+      "zero_division_policy": "Precision/recall/F1 use zero when denominator is zero."
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_weighted_loss": 0.35341520814788524,
+        "validation_macro_f1": 0.6525529108666617,
+        "validation_accuracy": 0.8255065032516258,
+        "elapsed_seconds": 7.70608141699995
+      },
+      {
+        "epoch": 2,
+        "train_weighted_loss": 0.30858368189330965,
+        "validation_macro_f1": 0.6461908054338615,
+        "validation_accuracy": 0.8145635317658829,
+        "elapsed_seconds": 15.405494917002216
+      },
+      {
+        "epoch": 3,
+        "train_weighted_loss": 0.29926024625354414,
+        "validation_macro_f1": 0.6509563166681175,
+        "validation_accuracy": 0.8236305652826413,
+        "elapsed_seconds": 23.15180903900182
+      },
+      {
+        "epoch": 4,
+        "train_weighted_loss": 0.29253127485725283,
+        "validation_macro_f1": 0.6534398729632206,
+        "validation_accuracy": 0.8300712856428214,
+        "elapsed_seconds": 30.704142534999846
+      },
+      {
+        "epoch": 5,
+        "train_weighted_loss": 0.2869015664676472,
+        "validation_macro_f1": 0.6463549502630935,
+        "validation_accuracy": 0.8199099549774888,
+        "elapsed_seconds": 38.592262522000965
+      },
+      {
+        "epoch": 6,
+        "train_weighted_loss": 0.2825904584912235,
+        "validation_macro_f1": 0.6541923194818932,
+        "validation_accuracy": 0.8267571285642822,
+        "elapsed_seconds": 46.514178090001224
+      },
+      {
+        "epoch": 7,
+        "train_weighted_loss": 0.27878473846103297,
+        "validation_macro_f1": 0.6470548942148014,
+        "validation_accuracy": 0.8198161580790395,
+        "elapsed_seconds": 54.26115880400175
+      },
+      {
+        "epoch": 8,
+        "train_weighted_loss": 0.27581640203632746,
+        "validation_macro_f1": 0.6392038787058051,
+        "validation_accuracy": 0.8172211105552777,
+        "elapsed_seconds": 62.16619058099968
+      },
+      {
+        "epoch": 9,
+        "train_weighted_loss": 0.27271449552115007,
+        "validation_macro_f1": 0.641444593547217,
+        "validation_accuracy": 0.8166270635317658,
+        "elapsed_seconds": 70.2247376209998
+      },
+      {
+        "epoch": 10,
+        "train_weighted_loss": 0.26978101431517976,
+        "validation_macro_f1": 0.6409425070511023,
+        "validation_accuracy": 0.8145635317658829,
+        "elapsed_seconds": 78.21389427800023
+      }
+    ]
+  },
+  "checkpoint_sha256": "4f2f59092e1a41b9c99ab6506dac152fab8b862e8eea3a65b0508171a496a30d",
+  "predictions_sha256": "ef3cd1e7b520a0e91eb6dc18408d01e45385472575058919fc83654e2689d874"
+}

@@ -1,0 +1,138 @@
+{
+  "manifest_sha256": "eeb1685a28fba76c472a558ba06abfece46a5b44573725885b1a0e1cf9584251",
+  "plan_sha256": "a404cfbd73fde80527d60fcf25b74c1d5109534b14ae87089fa8fd94bf761ecd",
+  "source_sha256": {
+    "scripts/tune_models.py": "2751359bc8cb7e55c21f2b378634d32f6e7e75fbd4982884dadc22d259b93620",
+    "scripts/train_mlp.py": "dc78c078940e0336dbe85d1051d2cc612c936b1df73a0fd7a51fcd3822d7c158",
+    "scripts/train_cnn.py": "f45a4a1f134ab4e73b659bac7bb284397641353420460d2ccd1df479ce5c9213",
+    "scripts/train_lstm.py": "a81beba95045d263d0a5e6037cde31930291ce957369e33b4b1186ddcbcead48",
+    "scripts/train_transformer.py": "0d830fa72688899a39eb9359059fb83c80b3111b14b273b51bc9f374cad293ea",
+    "scripts/build_features.py": "8bd42713aa94b1b2ab47d8ea63de5aaa423a91a2aab7134d5af8b6f14e0f25aa",
+    "scripts/evaluate_baselines.py": "aee8ff1432f5478bc1da281b1fccd3802b0c750327cadefb1b3adb055b335b2b",
+    "scripts/count_french_sequences.py": "97e475891956a4afcdc7908562c234ac2d49cc035073b79dc4f64859883f364f",
+    "models/mlp.py": "2da4576ab7e071c7eccca334667d9fd05362c682c3827f4adc8eb40cc609fbe4",
+    "models/cnn_1d.py": "1d2dcce5d88c26314b9770019dce106e5e2caac85ba2513581c5084be695ca6c",
+    "models/lstm.py": "4d377539248cbf008f1e99cfed565a95036782f229b993a8f5c2690b894a208e",
+    "models/transformer.py": "3bf34b634adf4e9a5e3685bf2a72860d13a9d468b536a4afdf89c6774e9e0a85"
+  },
+  "test_evaluated": false,
+  "primary_metric": "macro_f1",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "selected": {
+    "mlp": {
+      "config": {
+        "hidden_sizes": [
+          128,
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.003,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      "config_sha256": "b60df66d375711b32bde8c5b7460b901b805a96ab9610caf462054df5a2226b9",
+      "checkpoint_sha256": {
+        "42": "2bcfbe0aa63746fbbf3bc063147e0a9803d8c3ea6649cabf9673f474b3f56ac2",
+        "123": "49be067b90de3d3725e839e27993eacb622f8dd5a0248acb7bbd27458d733dff",
+        "2026": "8517396d30db64b86c188c899dfa90f542562344571695733923c07e889f134c"
+      }
+    },
+    "cnn_1d": {
+      "config": {
+        "channels": [
+          16,
+          32
+        ],
+        "kernel_size": 3,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.003,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      "config_sha256": "3b02628a8fec5f9782879c7f9f963945baf244c01d36fa8e6498191ac92e8b63",
+      "checkpoint_sha256": {
+        "42": "e9d5e6de94dbc7df6b7315a590c9f98511d039571d76964378c3da0d1f653ec3",
+        "123": "fac897d0ae9623148e0aa6d5b2e632b02b47efee40db30a5e55a90b70a2a8e60",
+        "2026": "96d24585f177efe67fcae396e897dc607dc09aaeaae4cc69cb54a79f42ad67a4"
+      }
+    },
+    "lstm": {
+      "config": {
+        "lstm_hidden_size": 96,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      "config_sha256": "5adb2ff18dbe04d14d27451135a61facf5b926608b14b09d138eb6643f8649e7",
+      "checkpoint_sha256": {
+        "42": "c529b60fb14fe0141d59bff275665834eae4596dfeade37f073a2642055f9d9b",
+        "123": "48304e31a0c45368715f5fa06d0cf5361121e20d06d22bde95ec4d1c28285c92",
+        "2026": "fadc5f4f3d66805543e22e10f94ee6554287bde9f6f2173b66fb822675316284"
+      }
+    },
+    "transformer": {
+      "config": {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 4,
+        "layers": 2,
+        "feedforward": 64,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      "config_sha256": "56fefd22ff404b18fa4355c0e369a8a68aa88675ba57228301e089779ada80d8",
+      "checkpoint_sha256": {
+        "42": "6262c0d9651d99886854873f9d78e8d937c34d45324b311b01708f96c82269dc",
+        "123": "79d555c7ba8412d6480779f3761e0dfe57f38fa8a06d58a6ba62d2290f9d3bf8",
+        "2026": "e5c625a599ebd4654c209d02e3205bd721606fb42ce1d6a8aff68aa2db983500"
+      }
+    }
+  }
+}

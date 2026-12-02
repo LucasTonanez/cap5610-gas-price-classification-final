@@ -1,0 +1,2 @@
+# The feature pipeline needs only NumPy. Neural-training dependencies come later.
+numpy>=1.26,<3

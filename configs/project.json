@@ -1,0 +1,17 @@
+{
+  "dataset_year": 2025,
+  "fuel_grades": ["E10", "E85", "SP95", "SP98"],
+  "history_events": 14,
+  "target_events": 1,
+  "stride_events": 15,
+  "threshold_eur": "0.01",
+  "stable_includes_boundaries": true,
+  "train_end": "2025-08-31",
+  "validation_end": "2025-10-31",
+  "test_end": "2025-12-31",
+  "seeds": [42, 123, 2026],
+  "models": ["mlp", "cnn_1d", "lstm", "transformer"],
+  "primary_metric": "macro_f1",
+  "baselines": ["majority_class", "stable"],
+  "note": "Shared feature builder consumes this file. The standalone counter uses matching CLI defaults. Training budgets are to be agreed before neural tuning."
+}

@@ -1,0 +1,1602 @@
+{
+  "version": 1,
+  "search_seed": 42,
+  "selection": "highest validation macro-F1; exact ties choose earlier trial",
+  "trials_per_model": 20,
+  "models": {
+    "mlp": [
+      {
+        "hidden_sizes": [
+          128,
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          128,
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          256,
+          128
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          256,
+          128
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          128,
+          128,
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          128,
+          128,
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          128,
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          128,
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          256,
+          128
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          256,
+          128
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          128,
+          128,
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          128,
+          128,
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          128,
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.003,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          128,
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.003,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          256,
+          128
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          256,
+          128
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          128,
+          128,
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          128,
+          128,
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          128,
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          128,
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      }
+    ],
+    "cnn_1d": [
+      {
+        "channels": [
+          16,
+          32
+        ],
+        "kernel_size": 3,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "channels": [
+          16,
+          32
+        ],
+        "kernel_size": 3,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "channels": [
+          32,
+          64
+        ],
+        "kernel_size": 3,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "channels": [
+          32,
+          64
+        ],
+        "kernel_size": 3,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "channels": [
+          16,
+          32
+        ],
+        "kernel_size": 5,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "channels": [
+          16,
+          32
+        ],
+        "kernel_size": 5,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "channels": [
+          16,
+          32
+        ],
+        "kernel_size": 3,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "channels": [
+          16,
+          32
+        ],
+        "kernel_size": 3,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "channels": [
+          32,
+          64
+        ],
+        "kernel_size": 3,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "channels": [
+          32,
+          64
+        ],
+        "kernel_size": 3,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "channels": [
+          16,
+          32
+        ],
+        "kernel_size": 5,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "channels": [
+          16,
+          32
+        ],
+        "kernel_size": 5,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "channels": [
+          16,
+          32
+        ],
+        "kernel_size": 3,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.003,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "channels": [
+          16,
+          32
+        ],
+        "kernel_size": 3,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.003,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "channels": [
+          32,
+          64
+        ],
+        "kernel_size": 3,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "channels": [
+          32,
+          64
+        ],
+        "kernel_size": 3,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "channels": [
+          16,
+          32
+        ],
+        "kernel_size": 5,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "channels": [
+          16,
+          32
+        ],
+        "kernel_size": 5,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "channels": [
+          16,
+          32
+        ],
+        "kernel_size": 3,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "channels": [
+          16,
+          32
+        ],
+        "kernel_size": 3,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      }
+    ],
+    "lstm": [
+      {
+        "lstm_hidden_size": 64,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "lstm_hidden_size": 64,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "lstm_hidden_size": 96,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "lstm_hidden_size": 96,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "lstm_hidden_size": 128,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "lstm_hidden_size": 128,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "lstm_hidden_size": 64,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "lstm_hidden_size": 64,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "lstm_hidden_size": 96,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "lstm_hidden_size": 96,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "lstm_hidden_size": 128,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "lstm_hidden_size": 128,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "lstm_hidden_size": 64,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.003,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "lstm_hidden_size": 64,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.003,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "lstm_hidden_size": 96,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "lstm_hidden_size": 96,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "lstm_hidden_size": 128,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "lstm_hidden_size": 128,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "lstm_hidden_size": 64,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "lstm_hidden_size": 64,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      }
+    ],
+    "transformer": [
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 4,
+        "layers": 2,
+        "feedforward": 64,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 4,
+        "layers": 2,
+        "feedforward": 64,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 2,
+        "layers": 2,
+        "feedforward": 64,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 2,
+        "layers": 2,
+        "feedforward": 64,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 4,
+        "layers": 2,
+        "feedforward": 128,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 4,
+        "layers": 2,
+        "feedforward": 128,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 4,
+        "layers": 2,
+        "feedforward": 64,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 4,
+        "layers": 2,
+        "feedforward": 64,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 2,
+        "layers": 2,
+        "feedforward": 64,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 2,
+        "layers": 2,
+        "feedforward": 64,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 4,
+        "layers": 2,
+        "feedforward": 128,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 4,
+        "layers": 2,
+        "feedforward": 128,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.003,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 4,
+        "layers": 2,
+        "feedforward": 64,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.3,
+        "learning_rate": 0.003,
+        "weight_decay": 0.001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 4,
+        "layers": 2,
+        "feedforward": 64,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 2,
+        "layers": 2,
+        "feedforward": 64,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 2,
+        "layers": 2,
+        "feedforward": 64,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 4,
+        "layers": 2,
+        "feedforward": 128,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 4,
+        "layers": 2,
+        "feedforward": 128,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 4,
+        "layers": 2,
+        "feedforward": 64,
+        "loss": "cross_entropy",
+        "focal_gamma": 2.0
+      },
+      {
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "batch_size": 512,
+        "max_epochs": 20,
+        "patience": 4,
+        "min_improvement": 0.0001,
+        "max_seconds_per_seed": 180,
+        "cpu_threads": 4,
+        "class_weighted_loss": true,
+        "d_model": 32,
+        "heads": 4,
+        "layers": 2,
+        "feedforward": 64,
+        "loss": "focal",
+        "focal_gamma": 2.0
+      }
+    ]
+  }
+}

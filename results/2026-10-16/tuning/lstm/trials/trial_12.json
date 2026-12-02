@@ -1,0 +1,140 @@
+{
+  "trial": 12,
+  "seed": 42,
+  "config": {
+    "lstm_hidden_size": 64,
+    "hidden_sizes": [
+      64
+    ],
+    "dropout": 0.3,
+    "learning_rate": 0.003,
+    "weight_decay": 0.001,
+    "batch_size": 512,
+    "max_epochs": 20,
+    "patience": 4,
+    "min_improvement": 0.0001,
+    "max_seconds_per_seed": 180,
+    "cpu_threads": 4,
+    "class_weighted_loss": true,
+    "loss": "cross_entropy",
+    "focal_gamma": 2.0
+  },
+  "result": {
+    "seed": 42,
+    "best_epoch": 5,
+    "epochs_run": 9,
+    "seconds": 42.81116897299944,
+    "stop_reason": "early_stopping",
+    "parameters": 25539,
+    "validation": {
+      "accuracy": 0.8243809404702351,
+      "macro_f1": 0.6519186721700282,
+      "balanced_accuracy": 0.75165556603541,
+      "confusion_matrix_actual_rows_predicted_columns": [
+        [
+          1625,
+          413,
+          404
+        ],
+        [
+          1940,
+          22842,
+          2203
+        ],
+        [
+          306,
+          351,
+          1900
+        ]
+      ],
+      "per_class": {
+        "down": {
+          "precision": 0.41978816843192973,
+          "recall": 0.6654381654381655,
+          "f1": 0.5148107080627277,
+          "support": 2442
+        },
+        "stable": {
+          "precision": 0.9676353469456918,
+          "recall": 0.8464702612562535,
+          "f1": 0.9030064636002451,
+          "support": 26985
+        },
+        "up": {
+          "precision": 0.4215664521854892,
+          "recall": 0.7430582714118107,
+          "f1": 0.5379388448471121,
+          "support": 2557
+        }
+      },
+      "zero_division_policy": "Precision/recall/F1 use zero when denominator is zero."
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_weighted_loss": 0.7521141431303889,
+        "validation_macro_f1": 0.6488757183606436,
+        "validation_accuracy": 0.818471735867934,
+        "elapsed_seconds": 3.3701808789992356
+      },
+      {
+        "epoch": 2,
+        "train_weighted_loss": 0.6885422454629999,
+        "validation_macro_f1": 0.6356574399884857,
+        "validation_accuracy": 0.8061530765382692,
+        "elapsed_seconds": 6.84527411900126
+      },
+      {
+        "epoch": 3,
+        "train_weighted_loss": 0.6617561780504433,
+        "validation_macro_f1": 0.6483114082423146,
+        "validation_accuracy": 0.8249749874937469,
+        "elapsed_seconds": 10.185140102999867
+      },
+      {
+        "epoch": 4,
+        "train_weighted_loss": 0.6434664523385012,
+        "validation_macro_f1": 0.6455846665557502,
+        "validation_accuracy": 0.8176588294147074,
+        "elapsed_seconds": 15.789356901001156
+      },
+      {
+        "epoch": 5,
+        "train_weighted_loss": 0.6287819622760209,
+        "validation_macro_f1": 0.6519186721700282,
+        "validation_accuracy": 0.8243809404702351,
+        "elapsed_seconds": 21.294271214999753
+      },
+      {
+        "epoch": 6,
+        "train_weighted_loss": 0.6170531732684235,
+        "validation_macro_f1": 0.6432774090717248,
+        "validation_accuracy": 0.816251875937969,
+        "elapsed_seconds": 26.760031678000814
+      },
+      {
+        "epoch": 7,
+        "train_weighted_loss": 0.608716354298467,
+        "validation_macro_f1": 0.6382982589849727,
+        "validation_accuracy": 0.8159392196098049,
+        "elapsed_seconds": 32.092533874001674
+      },
+      {
+        "epoch": 8,
+        "train_weighted_loss": 0.596891339858343,
+        "validation_macro_f1": 0.6514109919873085,
+        "validation_accuracy": 0.8250375187593797,
+        "elapsed_seconds": 37.48735426799976
+      },
+      {
+        "epoch": 9,
+        "train_weighted_loss": 0.5906834890016458,
+        "validation_macro_f1": 0.6506778008880313,
+        "validation_accuracy": 0.8264757378689345,
+        "elapsed_seconds": 42.672895229999995
+      }
+    ]
+  },
+  "checkpoint_sha256": "6e79f0fefcbee50db0c8f05dc956116b068277712d7bc207a2aac9e6d0d2238b",
+  "predictions_sha256": "808d88b096c757c9579a0dac69ad22a63fc11fcdad436a4c494200b5ea73374a"
+}
