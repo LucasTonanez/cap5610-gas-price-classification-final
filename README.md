@@ -96,6 +96,7 @@ python scripts/count_french_sequences.py
 ```
 
 The command downloads the archive into temporary storage and prints JSON.
+On Windows, download the archive first and pass it with `--archive data/2025.zip`.
 Alternatively, use an existing archive and save the results:
 
 ```sh

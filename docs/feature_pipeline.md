@@ -80,7 +80,8 @@ dataset build may audit test label counts but must not use them to select models
 
 The three required neural seeds remain 42/123/2026, with comparable tuning and
 training budgets and identical input information. Initial MLP, CNN, LSTM and Transformer validation experiments are documented
-separately; final test evaluation remains reserved.
+separately; the final one-time test results are in
+`results/2026-11-29/test_results.json`.
 
 ## Full-archive validation (October 16, 2026)
 

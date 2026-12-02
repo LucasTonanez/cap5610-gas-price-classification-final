@@ -73,5 +73,6 @@ The full suite passed 21 tests. The extended trainer also exactly reproduced
 the earlier MLP seed-42 validation predictions/metrics. Saved CNN checkpoints
 reproduced all saved validation predictions and metrics.
 
-Local artifacts: `artifacts/cnn_v1/results.json` and
-`artifacts/validation_comparison.json`. Large checkpoints/predictions stay local.
+Run details were written locally to `artifacts/cnn_v1/results.json` by
+`scripts/train_cnn.py` (not included in the repository); tuned and final results
+are in `tuning_results.md` and `../results/`.

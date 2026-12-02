@@ -119,6 +119,9 @@ def history_features(history, fuel, threshold):
     prices = np.asarray(exact_prices, dtype=np.float64)
     if not np.all(np.isfinite(prices)) or np.any(prices <= 0):
         raise ValueError("Prices must be positive and finite.")
+    # Per-event channels (9 per event). The first event has no predecessor, so its
+    # change, percent change and gap are set to 0. Hour and weekday are encoded as
+    # sine/cosine pairs so 23:00 sits next to 00:00 and Sunday next to Monday.
     changes = np.asarray([float(b - a) for a, b in zip(exact_prices, exact_prices[1:])])
     gaps = np.asarray([(b - a).total_seconds() / 3600 for a, b in zip(times, times[1:])])
     hour = np.asarray([t.hour + t.minute / 60 + t.second / 3600 for t in times])
@@ -128,15 +131,21 @@ def history_features(history, fuel, threshold):
         np.r_[0., gaps], np.sin(2 * np.pi * hour / 24), np.cos(2 * np.pi * hour / 24),
         np.sin(2 * np.pi * weekday / 7), np.cos(2 * np.pi * weekday / 7), weekday >= 5,
     ])
+    # History summaries over the last 3, 7 and 14 events (all from inputs only).
     means = [prices[-n:].mean() for n in (3, 7, 14)]
     summary = means + [prices[-n:].std(ddof=0) for n in (3, 7, 14)]
     for n in (7, 14):
         summary.extend([prices[-n:].min(), prices[-n:].max(), np.ptp(prices[-n:])])
+    # Least-squares slope of price against event index (centred), i.e. the price
+    # trend in euros per update over each window.
     for n in (3, 7, 14):
         axis = np.arange(n) - (n - 1) / 2
         summary.append(np.dot(axis, prices[-n:]) / np.dot(axis, axis))
     summary.extend(prices[-1] - mean for mean in means)
     summary.extend([gaps.mean(), gaps.std(ddof=0), gaps.min(), gaps.max()])
+    # How many of the 14 updates fall within the last 24 hours / 7 days of the
+    # newest input event (update frequency), then counts of past up/stable/down moves
+    # using the same exact-decimal +/- EUR 0.01 boundaries as the labels.
     age_hours = np.asarray([(times[-1] - t).total_seconds() / 3600 for t in times])
     summary.extend([np.sum(age_hours <= 24), np.sum(age_hours <= 7 * 24)])
     moves = Counter(class_name(b - a, threshold)

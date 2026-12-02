@@ -15,7 +15,11 @@ def classification_metrics(y_true, y_pred):
             or not np.all(np.isin(actual, [0, 1, 2]))
             or not np.all(np.isin(predicted, [0, 1, 2]))):
         raise ValueError("Expected nonempty matching vectors with class IDs 0, 1, 2.")
+    # Confusion matrix in one pass: pair (actual a, predicted p) maps to cell a*3+p,
+    # so counting those codes and reshaping to 3x3 gives rows = actual, cols = predicted.
     matrix = np.bincount(actual.astype(int) * 3 + predicted.astype(int), minlength=9).reshape(3, 3)
+    # Row sums = true examples per class (support); column sums = predictions per
+    # class; the diagonal = correct predictions (true positives) per class.
     support = matrix.sum(axis=1)
     positives = matrix.sum(axis=0)
     tp = matrix.diagonal()

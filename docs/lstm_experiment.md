@@ -60,6 +60,6 @@ validation pilots do not establish a clear final winner.
 
 Selected epochs for seeds 42/123/2026: 9/1/1; early stopping after 13/5/5 epochs.
 The full suite passed 25 tests. Saved checkpoints are verified against saved
-full-validation predictions and metrics. Full run details are in
-`artifacts/lstm_v1/results.json`; the combined local comparison is
-`artifacts/validation_comparison_lstm.json`. Transformer was implemented after this pilot; see `transformer_experiment.md`.
+full-validation predictions and metrics. Run details were written locally to
+`artifacts/lstm_v1/results.json` by `scripts/train_lstm.py` (not included in the
+repository); tuned and final results are in `tuning_results.md` and `../results/`. Transformer was implemented after this pilot; see `transformer_experiment.md`.

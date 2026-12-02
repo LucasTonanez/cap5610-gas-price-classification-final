@@ -28,11 +28,10 @@ All runs stopped through validation early stopping. The 180-second limit is
 a soft cap checked after an epoch; actual runtime differs across architectures.
 The complete suite passed 29 tests. Transformer checkpoints reproduce saved
 full-validation predictions and metrics exactly after reload; provenance hashes
-were checked. No test metrics have been evaluated.
+were checked. These were initial (pre-tuning) validation runs; the tuned results
+are in `tuning_results.md` and the final one-time test results in
+`../results/2026-11-29/test_results.json` (all seeds, per-class metrics and
+confusion matrices).
 
-Before final test evaluation, freeze all settings and the comparison protocol.
-Report all seeds, per-class metrics and confusion matrices, not only the best seed.
-Model ownership, proposal/presentation and final report remain team tasks.
-
-Local detailed reports: `artifacts/<model>_v1/results.json` (CNN uses `cnn_v1`).
-Combined local report: `artifacts/validation_comparison_all_models.json`.
+Per-run reports for these pilot runs were written locally under `artifacts/` by
+the `scripts/train_*.py` commands in the README and are not included in the repository.

@@ -13,7 +13,12 @@ class PriceTransformer(nn.Module):
             raise ValueError("Dimensions must be positive integers.")
         if d_model % 2 or d_model % heads:
             raise ValueError("Use an even width divisible by the head count.")
+        # Each of the 14 events (9 channels) becomes one d_model-wide token.
         self.projection = nn.Linear(9, d_model)
+        # Fixed sinusoidal position encoding (Vaswani et al., 2017): position p gets
+        # sin(p * w_i) in even dimensions and cos(p * w_i) in odd ones, with
+        # frequencies w_i = 10000^(-2i / d_model). It tells attention the event order;
+        # real time gaps between events are already one of the 9 input channels.
         positions = torch.arange(14, dtype=torch.float32).unsqueeze(1)
         frequencies = torch.exp(torch.arange(0, d_model, 2) * (-math.log(10000.) / d_model))
         encoding = torch.zeros(14, d_model)
